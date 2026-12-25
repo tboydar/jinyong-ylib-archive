@@ -35,7 +35,7 @@ header a,footer a,.jump,.cta{text-decoration:none}
 .brand{gap:12px;font:700 24px/1 var(--serif);letter-spacing:.08em}
 .brand img{transform:rotate(-3deg)}
 .brand span{padding-left:15px;border-left:1px solid #c6bca6;color:var(--muted);font:400 14px/1.3 sans-serif;letter-spacing:.15em}
-nav{gap:clamp(18px,3vw,46px);font-size:15px;letter-spacing:.06em;font-weight:500}
+nav{gap:clamp(16px,2.2vw,36px);font-size:15px;letter-spacing:.06em;font-weight:500}
 nav a{padding:10px 0}
 .repo{display:flex;align-items:center}
 .repo svg{width:23px;height:23px}
@@ -162,7 +162,7 @@ dialog a:not([hidden]){display:inline-flex;align-items:center;margin:5px 16px 0 
   .brand{font-size:17px;gap:6px}
   .brand img{width:26px;height:26px}
   nav{font-size:13px;gap:12px}
-  .repo{display:none}
+  .repo,.about-nav{display:none}
   .hero{background:#f9ebd7}
   .hero::before{background-image:linear-gradient(180deg,#f9ebd7 0%,transparent 48%),url(teahouse.webp);background-size:100% 100%,auto 100%;background-position:70% bottom;top:auto;height:61vw}
   .hero .wrap{padding:30px 0 43vw}

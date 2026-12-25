@@ -1,0 +1,46 @@
+.brand{white-space:nowrap}
+.archive{width:min(960px,88%);margin:44px auto 70px}
+.archive a{color:var(--teal)}
+.archive h1{font:700 clamp(34px,5.6vw,58px)/1.35 var(--serif);letter-spacing:.1em;margin:14px 0}
+.intro{font:500 clamp(17px,1.7vw,21px)/1.9 var(--serif);max-width:41em}
+.cue{margin:18px 0 32px;display:flex;gap:12px 24px;flex-wrap:wrap}
+.cover{margin:1.75em 0 2.5em}
+figure img{display:block;width:100%;height:auto}
+figcaption{margin-top:12px;font-size:14px;line-height:1.8;color:#555d53}
+.essay{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:6%}
+.essay figure{margin:4px 0 36px}
+.essay h2{font-size:23px;letter-spacing:.035em}
+.essay section,.archive section{scroll-margin-top:20px}
+.essay section{margin-bottom:32px}
+.essay p,.closing p{margin:10px 0 14px;font:17px/2 var(--serif);text-align:justify}
+.archive time,.date{color:var(--red);font-variant-numeric:tabular-nums;letter-spacing:.045em}
+.date{font-size:15px;display:block;margin-bottom:5px}
+.refs,.links{display:flex;gap:7px 18px;flex-wrap:wrap;font-size:15px}
+.closing{padding:23px;border:1px solid var(--border);background:#f4efe3}
+.letter-list{padding:0;list-style:none}
+.letter-list li{border-bottom:1px solid var(--border)}
+.letter-list>li>a{display:grid;grid-template-columns:7.2em 1fr;gap:15px;text-decoration:none;padding:12px 0}
+.letter-list>li>a:hover span{text-decoration:underline}
+.letter-form{display:flex;flex-wrap:wrap;gap:10px 16px;margin:22px 0;align-items:center}
+.letter-form input{min-width:0;width:min(100%,330px);background:#fffdf7;border:1px solid #b6ad94;border-radius:4px;padding:9px 13px}
+.letter-form output{color:var(--red)}
+@media(max-width:760px){
+ .archive{margin:28px auto 42px}
+ .essay{display:block}
+ .essay aside{display:grid;grid-template-columns:1fr 1.4fr;gap:18px}
+ .essay p,.closing p{text-align:left}
+ .letter-list>li>a{grid-template-columns:1fr;gap:2px}
+ .letter-form input{width:100%}
+ .cue{gap:8px 15px}
+}
+@media(max-width:420px){.brand{font-size:16px}nav{gap:9px}.essay h2{font-size:21px}}
+.archive .context{margin:16px 0;max-width:52em;color:#50594e}
+.letter-list details{margin:-5px 0 14px calc(7.2em + 15px)}
+.letter-list summary{font-size:14px;cursor:pointer;color:var(--muted)}
+.letter-list details ul{padding:8px 0 0 1.25em}
+.letter-list details li{border:0;font-size:15px;margin:4px 0}
+.letter-list small{color:var(--red)}
+.letter-form button{text-decoration:underline;text-underline-offset:4px}
+.letter-form select{background:var(--paper);border:1px solid #b6ad94;border-radius:4px;padding:8px}
+@media(max-width:760px){.letter-list details{margin-left:0}}
+.letter-list details a{font-size:13px;white-space:nowrap;margin-left:3px}
