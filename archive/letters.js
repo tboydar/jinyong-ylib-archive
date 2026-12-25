@@ -7,7 +7,8 @@ const issues = [...document.querySelectorAll('.letter-list > li')].map(row => ({
   date: row.querySelector('time').dateTime,
   subject: normalize(row.querySelector('span').textContent),
   details: row.querySelector('details'),
-  items: [...row.querySelectorAll('details li')].map(item => normalize(item.textContent))
+  // 題名後面的回放日期僅供查證，避免與電子報刊期混淆。
+  items: [...row.querySelectorAll('details li')].map(item => normalize(item.firstChild.textContent))
 }))
 function filterLetters() {
   let hits = 0
