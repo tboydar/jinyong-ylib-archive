@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>金庸茶館｜遠流舊站典藏</title>
+  <meta name="description" content="從金庸圖書館到飛鴻雪泥，查閱遠流金庸茶館的舊站目錄、文章題名和 1999 至 2026 年的首頁快照。非官方數位典藏。">
+  <meta name="theme-color" content="#f9f5eb">
+  <link rel="icon" href="./assets/seal.svg">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script defer src="./assets/catalog.js"></script>
+  <script defer src="./assets/site.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#collection">跳到館藏</a>
+<svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+  <symbol id="book" viewBox="0 0 64 56">
+    <path d="M32 44C24 40 17 39 5 42V13c9-3 20-1 27 4 7-5 18-7 27-4v29c-12-3-19-2-27 2Zm0 0V17M2 17v29c13-2 20-2 30 2 10-4 17-4 30-2V17M11 9c6-1 15 1 21 6 4-4 12-7 20-7"/>
+    <path class="thin" d="M12 18v17m4-17v18m5-17v13m5-11v15m12-14v14m5-16v12m5-14v18m5-18v13"/>
+  </symbol>
+  <symbol id="peaks" viewBox="0 0 64 56">
+    <path d="M2 43 15 25l4 3 10-18 4-3 9 19 5-5 15 22M8 43l9-6 4 2 12-28m-5 14 4-5 4 5 5 13 5-11 8 15M19 43l10-11 4 1 4 8M4 47h42m-24 4h34M6 13l5 2 4-3m30-1 4 2 6-4"/>
+    <path class="thin" d="m7 38 9-7 5 1m25 0 3 7m-16-16-3 7m-3 14h31"/>
+  </symbol>
+  <symbol id="tea" viewBox="0 0 64 56">
+    <path d="M13 23Q12 41 31 45q17-2 19-21M14 23q16-4 35 0m-32 1q13 3 29 0m2 10q11 3 11-7 0-7-9-2M8 41q-7 2-1 5 23 7 48 0 7-3-2-5M24 17c4-4-6-6 0-11m8 11c6-6-7-8 1-15m8 14c3-4-4-6 0-9"/>
+    <path class="thin" d="M17 29q1 8 10 12m5-4q1-5 8-6-2 6-8 6m-2 1-4-6q6 0 6 5"/>
+  </symbol>
+  <symbol id="bird" viewBox="0 0 64 56">
+    <path d="m2 21 10-4q6-2 12 4C20 12 16 8 14 4c10 3 17 8 24 18Q46 11 61 9q-7 7-11 14l-9 7 17 10-17-3-10 7 3-9c-9-1-12-7-17-11l-5-3Z"/>
+    <path class="thin" d="M26 10q5 10 11 15M20 11l10 13m12 0 11-10m-9 13 7-7M15 19h1M3 44h16m-9 4h37m-12 4h22"/>
+  </symbol>
+  <symbol id="fan" viewBox="0 0 64 56">
+    <path d="M4 22Q32-10 60 22L32 47Zm7 6q21-21 42 0M13 15l19 32-9-37m9-2v39l9-37m10 5L32 47m-3 3 3-3 3 3"/>
+    <path class="thin" d="M9 21q5 1 11-4l9-3m-10 5 3-7m14 8 6-5 5 2 4 6m-15-9h1m-9 2h1M21 47q-1 6 9 4"/>
+  </symbol>
+  <symbol id="sword" viewBox="0 0 64 56">
+    <path d="m20 32 29-25 10-2-5 9-29 24m-8-9 11 12m-13-9 10 11m-7-7-11 9 4 5 11-10M6 44l6 7M16 38l4 4m-8-1 4 4M8 49c-5-1-6-4-5-8 2-7 8 0 9-8M25 33 53 9"/>
+    <path class="thin" d="M7 37q2-8 7-11M6 35l3-9M40 37h18m-13 4h10M10 12h13m-7 4h10"/>
+  </symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a href="#top" class="brand"><img src="./assets/seal.svg" alt="" width="35" height="35">金庸茶館<span>數位典藏</span></a>
+    <nav aria-label="主選單">
+      <a href="#collection">館藏目錄</a>
+      <a href="#history">歷年首頁</a>
+      <a href="#about">關於本站</a>
+      <a class="repo" href="https://github.com/tboydar/jinyong-ylib-archive" aria-label="GitHub 專案">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1a11 11 0 0 0-3.48 21.44c.55.1.75-.24.75-.53v-2c-3.06.67-3.71-1.3-3.71-1.3-.5-1.27-1.22-1.61-1.22-1.61-1-.69.08-.67.08-.67 1.1.08 1.69 1.14 1.69 1.14.98 1.68 2.58 1.19 3.21.91.1-.71.39-1.19.7-1.47-2.44-.28-5.01-1.22-5.01-5.44 0-1.2.43-2.18 1.14-2.95-.11-.28-.49-1.4.11-2.91 0 0 .93-.3 3.03 1.12a10.5 10.5 0 0 1 5.51 0c2.1-1.42 3.02-1.12 3.02-1.12.6 1.51.22 2.63.11 2.91a4.22 4.22 0 0 1 1.14 2.95c0 4.23-2.58 5.16-5.03 5.43.4.35.75 1.02.75 2.06v2.95c0 .29.2.64.76.53A11 11 0 0 0 12 1Z"/></svg>
+      </a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="page-title">
+    <div class="wrap">
+      <div class="kicker">遠流舊站<span></span>非官方復原計畫</div>
+      <div class="title"><h1 id="page-title">金庸茶館</h1><span aria-hidden="true">重訪</span></div>
+      <p>從一九九七年的茶館說起，<br>循著舊時網頁，重讀金迷筆下的江湖。</p>
+      <form role="search" id="search">
+        <svg class="line" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg>
+        <input id="query" aria-label="搜尋館藏" type="search" placeholder="搜尋篇名、人物、欄目或舊網址" maxlength="200">
+        <button type="submit">搜尋</button>
+      </form>
+      <a class="jump" href="#history">
+        <svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8m7-11v6l3 2"/></svg>翻閱歷年首頁<svg class="line" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+    </div>
+  </section>
+  <section class="wrap block" id="collection">
+    <div class="section-title"><h2>館藏目錄</h2><span class="rule"></span><button class="text-link" id="all">全部館藏</button></div>
+    <noscript>請啟用 JavaScript 以使用搜尋與日期選單，或直接看<a href="https://web.archive.org/web/20011128123550/http://jinyong.ylib.com.tw/">2001 年首頁快照</a>。</noscript>
+    <div id="categories" aria-label="館藏分類" role="group"></div>
+    <div id="results">
+      <div class="results-head">
+        <div><h3 id="heading" tabindex="-1">全部館藏</h3><span role="status" id="count"></span></div>
+        <div class="actions">
+          <button id="reset" class="text-link" hidden>清除篩選</button>
+          <select id="series" aria-label="選擇專欄"></select>
+        </div>
+      </div>
+      <p id="empty" hidden>查無符合的館藏。試試「郭靖」、「詩詞」或「金學會試」。</p>
+      <ul id="entries"></ul>
+      <div class="paging" id="paging">
+        <button id="prev" aria-label="上一頁">←</button>
+        <span id="position"></span>
+        <button id="next" aria-label="下一頁">→</button>
+      </div>
+    </div>
+  </section>
+  <section id="history">
+    <div class="wrap block">
+      <div class="section-title"><h2>歷年首頁</h2><span class="rule"></span><span class="dates">1999 — 2026</span></div>
+      <div class="history-grid">
+        <div>
+          <h3>那一天，茶館在聊什麼？</h3>
+          <p>以下選錄六期首頁，由本站重新整理當時的話題。也可以按日期查閱 Wayback Machine 收錄的首頁。</p>
+          <div id="years" role="group" aria-label="六期選輯"></div>
+        </div>
+        <div class="issue">
+          <div id="edition"></div>
+          <p id="story"></p>
+          <div id="related"></div>
+          <div class="controls">
+            <select id="year" aria-label="快照年份"></select>
+            <select id="day" aria-label="快照月日與時間，UTC"></select>
+            <a class="cta" id="visit" target="_blank" rel="noopener noreferrer">看首頁快照 <svg class="line" aria-hidden="true"><use href="#external"/></svg></a>
+          </div>
+          <small id="history-count"></small>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="wrap block" id="about">
+    <div class="section-title"><h2>關於本站</h2><span class="rule"></span></div>
+    <div class="about-grid">
+      <div><h3>從報紙走進網路的茶館</h3>
+      <p><a href="https://ylib.com/club/yuanliou-4.asp">遠流出版紀錄</a>記載，金庸茶館於 1997 年 3 月成立，並與《中國時報》浮世繪版同步刊登文章。茶館也讓讀者討論小說改版、參加金學會試，留下<a href="https://www.nlpi.edu.tw/Publications/libpub/fc93fc86-82ee-4ac2-b285-f775096e3a2e/Journal/a5e6a20a-9949-4ffb-812d-b8f3d0200668/Articles?articleId=1a3d1cc3-5e68-4902-89f1-73eac1b3b6ff">讀者社群的紀錄</a>。</p></div>
+      <div><h3>如何閱讀這份典藏</h3>
+      <p>這是非官方整理，沿用舊站欄名，另分六類。題名取自當年目錄，導讀由本站撰寫。點開每筆可查舊網址、快照日期與來源。標為「目錄紀錄」的項目僅核對到目錄和存檔索引，內文、圖片和互動功能可能缺漏。</p>
+      <a href="https://web.archive.org/web/*/http://jinyong.ylib.com.tw/" class="text-link">查閱原站存檔 ↗</a></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>金庸茶館 ・ 非官方數位典藏</span><a href="#top">回到頁首 ↑</a></div></footer>
+<dialog id="detail" aria-labelledby="item-title">
+  <form method="dialog"><button aria-label="關閉" autofocus>×</button></form>
+  <div id="item-label"></div><h2 id="item-title"></h2><p id="item-note"></p>
+  <dl id="facts"></dl>
+  <a id="open" class="cta" target="_blank" rel="noopener noreferrer">開啟 Wayback 快照 <svg class="line" aria-hidden="true"><use href="#external"/></svg></a>
+  <a id="source" class="text-link" target="_blank" rel="noopener noreferrer">查看原目錄 ↗</a>
+</dialog>
+</body>
+</html>
